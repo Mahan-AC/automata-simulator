@@ -1,0 +1,7 @@
+/build/
+/automata-simulator
+/automata-simulator.exe
+.vscode/
+.idea/
+*.o
+*.obj
